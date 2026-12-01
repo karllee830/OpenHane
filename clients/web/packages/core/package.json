@@ -7,8 +7,8 @@
   "dependencies": {
     "@hane/platform": "*",
     "@hane/protocol": "*",
-    "@hpke/core": "1.9.0",
-    "zustand": "5.0.15"
+    "@hpke/core": "1.10.1",
+    "zustand": "5.1.0"
   },
   "license": "AGPL-3.0-only"
 }
